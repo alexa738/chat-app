@@ -27,5 +27,5 @@ A simple **real-time chat application** built with **React** and **Socket.io**. 
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/alexa738/chat-app.git
+cd chat-app
